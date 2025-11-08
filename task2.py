@@ -114,7 +114,7 @@ class AddressBook(UserDict):
                     })
         return upcoming
 
-    # --- сохранение и загрузка ---
+
     def save_to_file(self):
         try:
             with open(DATA_FILE, "wb") as f:
@@ -133,7 +133,6 @@ class AddressBook(UserDict):
             self.data = {}
 
 
-# --- Декоратор для обработки ошибок ---
 def input_error(func):
     def inner(*args, **kwargs):
         try:
